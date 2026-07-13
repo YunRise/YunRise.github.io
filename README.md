@@ -1,1 +1,2 @@
-# YunRise.github.io
+# Kuan Chen
+Shandong University
